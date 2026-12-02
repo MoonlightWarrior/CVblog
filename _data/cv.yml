@@ -44,27 +44,27 @@
 - title: Experiences
   type: time_table
   contents:
-  - title: Undergraduate Student @ KAIST
-    institution: 'Individual Study: Dictionary Recovery via Autoencoders based on Sparsity'
+  - title: 'Individual Study: Dictionary Recovery via Autoencoders based on Sparsity'
+    institution: Undergraduate Student @ KAIST
     location: Daejeon, Republic of Korea
     year: Dec. 2025 – Mar. 2026
     description:
     - Advised by <a href="https://haywse.github.io/">Prof. Wooseok Ha</a> (MAS, KAIST)
     - Theoretical analysis on autoencoders, LoRA, sparse coding (paper reading)
-  - title: Seminar Participant
-    institution: Workshop on Algorithm for Students 2026
+  - title: Workshop on Algorithm for Students 2026
+    institution: Seminar Participant
     location: POSTECH
     year: Jan. 2026
     description:
     - 'Resources: <a href="https://sites.google.com/yonsei.ac.kr/was2026/home?authuser=0">[Homepage]</a>'
-  - title: Seminar Participant
-    institution: 'Mathematics × AI: Challenges and Opportunities'
+  - title: 'Mathematics × AI: Challenges and Opportunities'
+    institution: Seminar Participant
     location: KIAS
     year: Jul. 2026
     description:
     - 'Resources: <a href="https://symposia.kias.re.kr/2026-Math-X-AI">[Homepage]</a>'
-  - title: SIML Lab
-    institution: KAIRI
+  - title: KAIRI
+    institution: SIML Lab
     location: Seoul AI Hub
     year: Dec. 2026
     description:
@@ -110,20 +110,20 @@
 - title: Relevant Coursework
   type: time_table
   contents:
-  - title: Undergraduate Student @ KAIST
-    institution: Mathematics
+  - title: Mathematics
+    institution: Undergraduate Student @ KAIST
     location: Daejeon, Republic of Korea
     year: 2025 –
     description:
     - Calculus, Linear Algebra, Differential Equations, Learning Theory, Mathematical Statistics, Numerical Analysis, Advanced Statistics, Topology, Measure Theory, Probability Theory
-  - title: Undergraduate Student @ KAIST
-    institution: Computer Science
+  - title: Computer Science
+    institution: Undergraduate Student @ KAIST
     location: Daejeon, Republic of Korea
     year: 2025 –
     description:
     - Data Structures, Intro to Algorithms, Programming Languages, System Programming, Functional Programming, Formal Language and Automata, Intro to Databases, Computer Architecture, Intro to Machine Learning, Intro to Reinforcement Learning, Computer Security, Networks, Operating Systems
-  - title: Undergraduate Student @ KAIST
-    institution: Conducted Projects
+  - title: Conducted Projects
+    institution: Undergraduate Student @ KAIST
     location: Daejeon, Republic of Korea
     year: 2025 –
     description:
