@@ -1,175 +1,164 @@
+# GENERATED from the LaTeX CV by tools/tex2cv.py on every push to the CV repo.
+# Do not edit by hand: change the LaTeX in Overleaf and push it to GitHub.
+
 - title: General Information
   type: map
   contents:
-    - name: Full Name
-      value: Kangmin Kim (김강민)
-    - name: Location
-      value: Daejeon, Republic of Korea
-    - name: Email
-      value: moonlightkim@kaist.ac.kr
-    - name: Languages
-      value: "Korean (Native), English (Highly Proficient — TOEFL 112/120, TOEIC 940/990)"
+  - name: Full Name
+    value: Kangmin Kim (김강민)
+  - name: Affiliation
+    value: KAIST, Republic of Korea
+  - name: Email
+    value: moonlightkim@kaist.ac.kr
 
-- title: Profile
+- title: Personal Profile
   type: list
   contents:
-    - I am a third-year undergraduate student in Computer Science and Mathematical Sciences at KAIST. I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory. My research interests include ML/AI mathematical theory, optimization, sparse recovery, explainable AI, and statistics.
+  - 'I am a junior undergraduate student in Computer Science and Mathematical Sciences at KAIST. (Will be senior next semester) I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory. My research interests include: ML/AI Mathematical Theory, Optimization, Statistics.'
 
 - title: Education
   type: time_table
   contents:
-    - title: B.Sc. in Computing Sciences (Double Major in Mathematical Sciences)
-      institution: Korea Advanced Institute of Science and Technology (KAIST)
-      location: Daejeon, KR
-      year: 2025 - Present
-      description:
-        - "Total GPA: 4.13/4.3"
-        - Tuition and stipend fully covered by the National Science and Engineering Excellence Scholarship.
-        - Military service planned around 2028 (may be later).
-    - title: Exchange Student Program
-      institution: University of California, Berkeley
-      location: Berkeley, CA
-      year: Jun - Aug 2025
-      description:
-        - Summer visiting student; coursework in Computer Security (CS161) and Internet Architecture (CS168).
-        - Tuition and stipend fully covered by the KAIST Presidential Fellowship.
-    - title: High School
-      institution: Korean Science Academy (KSA)
-      location: Busan, KR
-      year: 2022 - 2025
-      description:
-        - Science High School for Gifted Students.
+  - title: B.S. in Computing Sciences
+    institution: Korea Advanced Institute of Science and Technology (KAIST)
+    location: Daejeon, Republic of Korea
+    year: Feb. 2025 – Current
+    description:
+    - 'Double Major in Mathematical Sciences, total GPA: 4.13/4.3'
+    - Tuition and stipend fully covered by National Science and Engineering Excellence Scholarship
+    - Military service (planned in 2028, but could be later)
+  - title: Exchange Student Program
+    institution: University of California, Berkeley
+    location: Berkeley, CA
+    year: Jun. 2025 – Aug. 2025
+    description:
+    - Summer visiting student; coursework in Computer Security (CS161) and Internet Architecture (CS168)
+    - Tuition and stipend fully covered by KAIST Presidential Fellowship.
+  - title: High School
+    institution: Korean Science Academy (KSA)
+    location: Busan, Republic of Korea
+    year: Feb. 2022 – Feb. 2025
+    description:
+    - Science High School for Gifted Students
 
-- title: Experience
+- title: Experiences
   type: time_table
   contents:
-    - title: "Individual Study: Dictionary Recovery via Autoencoders based on Sparsity"
-      institution: Undergraduate Student @ KAIST
-      location: Daejeon, KR
-      year: Dec 2025 - Mar 2026
-      description:
-        - Advised by <a href="https://haywse.github.io/">Prof. Wooseok Ha</a> (Dept. of Mathematical Sciences, KAIST).
-        - Theoretical analysis on autoencoders, LoRA, and sparse coding (paper reading).
-    - title: "Workshop on Algorithm for Students 2026 — Seminar Participant"
-      institution: POSTECH
-      location: Pohang, KR
-      year: Jan 2026
-      linkitems:
-        - link: https://sites.google.com/yonsei.ac.kr/was2026/home
-          linkname: Homepage
-    - title: "Mathematics × AI: Challenges and Opportunities — Seminar Participant"
-      institution: KIAS
-      location: Seoul, KR
-      year: Jul 2026
-      linkitems:
-        - link: https://symposia.kias.re.kr/2026-Math-X-AI
-          linkname: Homepage
-    - title: "Research Intern — KAIST AI Research Internship (KAIRI)"
-      institution: SIML Lab, KAIST Kim Jaechul Graduate School of AI
-      location: Seoul AI Hub, KR
-      year: Dec 2026
-      description:
-        - Statistical Inference and Machine Learning Lab, led by Prof. Juho Lee.
-      linkitems:
-        - link: https://siml.kaist.ac.kr/
-          linkname: Homepage
+  - title: Undergraduate Student @ KAIST
+    institution: 'Individual Study: Dictionary Recovery via Autoencoders based on Sparsity'
+    location: Daejeon, Republic of Korea
+    year: Dec. 2025 – Mar. 2026
+    description:
+    - Advised by <a href="https://haywse.github.io/">Prof. Wooseok Ha</a> (MAS, KAIST)
+    - Theoretical analysis on autoencoders, LoRA, sparse coding (paper reading)
+  - title: Seminar Participant
+    institution: Workshop on Algorithm for Students 2026
+    location: POSTECH
+    year: Jan. 2026
+    description:
+    - 'Resources: <a href="https://sites.google.com/yonsei.ac.kr/was2026/home?authuser=0">[Homepage]</a>'
+  - title: Seminar Participant
+    institution: 'Mathematics × AI: Challenges and Opportunities'
+    location: KIAS
+    year: Jul. 2026
+    description:
+    - 'Resources: <a href="https://symposia.kias.re.kr/2026-Math-X-AI">[Homepage]</a>'
+  - title: SIML Lab
+    institution: KAIRI
+    location: Seoul AI Hub
+    year: Dec. 2026
+    description:
+    - 'Resources: <a href="https://siml.kaist.ac.kr/">[Homepage]</a>'
 
-- title: Teaching Experience
+- title: Awards
   type: time_table
   contents:
-    - year: 2026 Fall
-      items:
-        - CS322 Introduction to Automata Theory — Teaching Assistant, KAIST
-    - year: 2026 Spring
-      items:
-        - MAS201 Introduction to Ordinary Differential Equations — Help Desk, KAIST
+  - year: '2026'
+    items:
+    - Bronze Prize, National University Mathematics Competition (Korean Mathematical Society)
+  - year: 2026 Fall
+    items:
+    - Honors Program (KAIST)
+  - year: 2025 Fall
+    items:
+    - Dean’s List (The School of Freshman, KAIST)
+  - year: '2025'
+    items:
+    - Gold Prize, National University Mathematics Competition (Korean Mathematical Society)
+    - ICPC Seoul Regional Finalist (ICPC Korea)
+    - The National Scholarship for Science and Engineering (Korea Student Aid Foundation)
+  - year: 2025, 2026
+    items:
+    - Winner on AI Competition(Club-level) (KAIST–POSTECH Science War)
+  - year: 2025 – 2030
+    items:
+    - KAIST Presidential Fellowship (KAIST)
+  - year: 2022 – 2023
+    items:
+    - Hanseong Scholarship for Gifted Students (Hanseong Sonajehan Scholarship Foundation)
 
-- title: Selected Academic Projects
+- title: Teaching Experiences
   type: time_table
   contents:
-    - title: "Multi-Agent Reinforcement Learning on a Mario Kart Environment"
-      institution: CS377 Intro to Reinforcement Learning (Instructor — Sungjin Ahn)
-      year: Spring 2026
-      description:
-        - Collaborators - Dongha Gwak, Seojin Yun (School of Computing, KAIST).
-    - title: "Investigating Attack and Defense Strategies on Linear Classification Using Adversarial Training"
-      institution: MAS473 Learning Theory (Instructor — Wooseok Ha)
-      year: Fall 2025
-      description:
-        - Collaborator - Jaemin Lim (School of Computing, KAIST).
-    - title: "Developing a File Transfer Protocol and Securing It via Cryptography"
-      institution: CS161 Computer Security, UC Berkeley (Instructor — Jonah Bedouch)
-      year: Summer 2025
-      description:
-        - Collaborator - Jaemin Lim (School of Computing, KAIST).
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2026 Fall
-      items:
-        - Honors Program, KAIST
-    - year: 2026
-      items:
-        - Bronze Prize, National University Mathematics Competition (Korean Mathematical Society)
-    - year: 2025 Fall
-      items:
-        - Dean's List, The School of Freshman, KAIST
-    - year: 2025
-      items:
-        - Gold Prize, National University Mathematics Competition (Korean Mathematical Society)
-        - ICPC Seoul Regional Finalist (ICPC Korea)
-        - The National Scholarship for Science and Engineering (Korea Student Aid Foundation)
-    - year: "2025, 2026"
-      items:
-        - Winner, AI Competition (club-level), KAIST–POSTECH Science War
-    - year: 2025 - 2030
-      items:
-        - KAIST Presidential Fellowship
-    - year: 2022 - 2023
-      items:
-        - Hanseong Scholarship for Gifted Students (Hanseong Sonajehan Scholarship Foundation)
+  - year: 2026 Fall
+    items:
+    - CS322(Introduction to Automata Theory) — TA, KAIST
+  - year: 2026 Spring
+    items:
+    - MAS201(Introduction to Ordinary Differential Equations) — Help Desk, KAIST
 
 - title: Relevant Coursework
-  type: nested_list
+  type: time_table
   contents:
-    - title: Mathematics
-      items:
-        - Calculus, Linear Algebra, Differential Equations, Topology, Measure Theory
-        - Learning Theory, Probability Theory, Mathematical Statistics, Advanced Statistics, Numerical Analysis
-    - title: Computer Science
-      items:
-        - Data Structures, Intro to Algorithms, Computer Architecture, System Programming, Operating Systems
-        - Programming Languages, Functional Programming, Formal Language and Automata, Intro to Databases
-        - Intro to Machine Learning, Intro to Reinforcement Learning, Computer Security, Networks
+  - title: Undergraduate Student @ KAIST
+    institution: Mathematics
+    location: Daejeon, Republic of Korea
+    year: 2025 –
+    description:
+    - Calculus, Linear Algebra, Differential Equations, Learning Theory, Mathematical Statistics, Numerical Analysis, Advanced Statistics, Topology, Measure Theory, Probability Theory
+  - title: Undergraduate Student @ KAIST
+    institution: Computer Science
+    location: Daejeon, Republic of Korea
+    year: 2025 –
+    description:
+    - Data Structures, Intro to Algorithms, Programming Languages, System Programming, Functional Programming, Formal Language and Automata, Intro to Databases, Computer Architecture, Intro to Machine Learning, Intro to Reinforcement Learning, Computer Security, Networks, Operating Systems
+  - title: Undergraduate Student @ KAIST
+    institution: Conducted Projects
+    location: Daejeon, Republic of Korea
+    year: 2025 –
+    description:
+    - 'CS377: Intro to RL, Spring 2026<ul><li>Instructor: <b>Sungjin Ahn</b> (School of Computing, KAIST)</li><li>Collaborator: Dongha Gwak, Seojin Yun (School of Computing, KAIST)</li><li>Project Topic: <i>Multi-Agent Reinforcement Learning on Mario Kart Environment</i></li></ul>'
+    - 'MAS473: Learning Theory, Fall 2025<ul><li>Instructor: <b>Wooseok Ha</b> (Dept. of Mathematical Sciences, KAIST)</li><li>Collaborator: Jaemin Lim (School of Computing, KAIST)</li><li>Project Topic: <i>Investigating Attack and Defense Strategies on Linear Classification Using Adversarial Training</i></li></ul>'
+    - 'CS161: Computer Security, Summer 2025 (Berkeley Exchange)<ul><li>Instructor: <b>Jonah Bedouch</b> (EECS Berkeley)</li><li>Collaborator: Jaemin Lim (School of Computing, KAIST)</li><li>Project Topic: <i>Developing a File Transfer Protocol and securing it via cryptography</i></li></ul>'
 
 - title: Skills
   type: nested_list
   contents:
-    - title: Programming
-      items:
-        - "Familiar: Python (PyTorch, NumPy), git, C++"
-        - "Novice: C, Java, SQL (Postgres), HTML/CSS"
-    - title: Tools
-      items:
-        - "Familiar: LaTeX (Overleaf/VSCode), Microsoft Office"
-        - "Novice: manim"
-    - title: Languages
-      items:
-        - "Korean (Native), English (Highly Proficient — TOEFL 112/120, TOEIC 940/990)"
+  - title: Languages
+    items:
+    - 'Native: Korean'
+    - 'Highly Proficient: English(TOEFL 112/120, TOEIC 940/990)'
+  - title: Programming
+    items:
+    - 'Familiar: <b>Python (PyTorch, NumPy, etc.)</b>, git,C++'
+    - 'Novice: C, Java, SQL (Postgres), HTML/CSS'
+  - title: Computer Misc.
+    items:
+    - 'Familiar: LaTeX (Overleaf/VSCode), Microsoft Office'
+    - 'Novice: manim'
 
 - title: Extracurricular Activities
   type: time_table
   contents:
-    - title: President
-      institution: KAIST Vlab (AI Club)
-      year: 2026 Fall
-    - title: Vice President
-      institution: KAIST Vlab (AI Club)
-      year: 2026 Spring
-    - title: ML (Math Letter) Editor-in-Chief
-      institution: KAIST Msquare (Mathematics Club)
-      year: 2026
-    - title: Automata Research Group
-      institution: GRASP (Graph Research)
-      year: 2026
+  - title: President
+    institution: KAIST Vlab (AI Club)
+    year: 2026 Fall
+  - title: Vice President
+    institution: KAIST Vlab (AI Club)
+    year: 2026 Spring
+  - title: ML(Math Letter) Editor-in-Chief
+    institution: KAIST Msquare (Mathematics Club)
+    year: '2026'
+  - title: Automata Research Group
+    institution: GRASP(Graph Research)
+    year: '2026'
