@@ -1,0 +1,64 @@
+# When the English CV data changes (pushed by the CV repo's publish workflow),
+# ask Claude to update the Korean CV data and open a pull request for review.
+name: Sync Korean CV
+
+on:
+  push:
+    branches: [main]
+    paths: ["_data/cv.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: cv-ko-sync
+  cancel-in-progress: true
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -q anthropic pyyaml
+
+      - name: Translate what changed
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          prev=()
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
+             && git fetch -q --depth=1 origin "$BEFORE" \
+             && git show "$BEFORE:_data/cv.yml" > "$RUNNER_TEMP/cv_prev.yml" 2>/dev/null; then
+            prev=(--previous-english "$RUNNER_TEMP/cv_prev.yml")
+          fi
+          python tools/translate_cv_ko.py --english _data/cv.yml --korean _data/cv_ko.yml \
+            --glossary tools/cv_ko_glossary.md "${prev[@]}"
+
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/cv_ko.yml; then echo "Korean CV already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch -c cv-ko-sync
+          git add _data/cv_ko.yml
+          git commit -q -m "Update the Korean CV to match _data/cv.yml (${GITHUB_SHA::7})"
+          git push -q -f origin cv-ko-sync
+          if [ "$(gh pr view cv-ko-sync --json state -q .state 2>/dev/null)" != "OPEN" ]; then
+            gh pr create --base main --head cv-ko-sync --title "Update the Korean CV" --body "$(printf '%s\n' \
+              "Claude translated the English CV changes from ${GITHUB_SHA::7} into \`_data/cv_ko.yml\`, reusing the existing Korean wording where the content did not change." \
+              "" \
+              "Review the wording, edit this branch if needed, then merge to publish /ko/cv/. Recurring terms live in \`tools/cv_ko_glossary.md\`." \
+              "" \
+              "Note: a later CV update re-runs the translation and replaces this branch.")"
+          fi
