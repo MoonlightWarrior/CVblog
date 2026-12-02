@@ -57,6 +57,22 @@
       linkitems:
         - link: https://sites.google.com/yonsei.ac.kr/was2026/home
           linkname: Homepage
+    - title: "Mathematics × AI: Challenges and Opportunities — Seminar Participant"
+      institution: KIAS
+      location: Seoul, KR
+      year: Jul 2026
+      linkitems:
+        - link: https://symposia.kias.re.kr/2026-Math-X-AI
+          linkname: Homepage
+    - title: "Research Intern — KAIST AI Research Internship (KAIRI)"
+      institution: SIML Lab, KAIST Kim Jaechul Graduate School of AI
+      location: Seoul AI Hub, KR
+      year: Dec 2026
+      description:
+        - Statistical Inference and Machine Learning Lab, led by Prof. Juho Lee.
+      linkitems:
+        - link: https://siml.kaist.ac.kr/
+          linkname: Homepage
 
 - title: Teaching Experience
   type: time_table
@@ -64,6 +80,8 @@
     - year: 2026 Fall
       items:
         - CS322 Introduction to Automata Theory — Teaching Assistant, KAIST
+    - year: 2026 Spring
+      items:
         - MAS201 Introduction to Ordinary Differential Equations — Help Desk, KAIST
 
 - title: Selected Academic Projects
@@ -91,13 +109,20 @@
     - year: 2026 Fall
       items:
         - Honors Program, KAIST
+    - year: 2026
+      items:
+        - Bronze Prize, National University Mathematics Competition (Korean Mathematical Society)
     - year: 2025 Fall
       items:
         - Dean's List, The School of Freshman, KAIST
     - year: 2025
       items:
         - Gold Prize, National University Mathematics Competition (Korean Mathematical Society)
+        - ICPC Seoul Regional Finalist (ICPC Korea)
         - The National Scholarship for Science and Engineering (Korea Student Aid Foundation)
+    - year: "2025, 2026"
+      items:
+        - Winner, AI Competition (club-level), KAIST–POSTECH Science War
     - year: 2025 - 2030
       items:
         - KAIST Presidential Fellowship
@@ -110,11 +135,11 @@
   contents:
     - title: Mathematics
       items:
-        - Calculus, Linear Algebra, Differential Equations, Topology
-        - Learning Theory, Mathematical Statistics, Advanced Statistics, Numerical Analysis
+        - Calculus, Linear Algebra, Differential Equations, Topology, Measure Theory
+        - Learning Theory, Probability Theory, Mathematical Statistics, Advanced Statistics, Numerical Analysis
     - title: Computer Science
       items:
-        - Data Structures, Intro to Algorithms, Computer Architecture, System Programming
+        - Data Structures, Intro to Algorithms, Computer Architecture, System Programming, Operating Systems
         - Programming Languages, Functional Programming, Formal Language and Automata, Intro to Databases
         - Intro to Machine Learning, Intro to Reinforcement Learning, Computer Security, Networks
 
@@ -123,8 +148,8 @@
   contents:
     - title: Programming
       items:
-        - "Familiar: Python (PyTorch, NumPy), git"
-        - "Novice: C, C++, Java, SQL (Postgres), HTML/CSS"
+        - "Familiar: Python (PyTorch, NumPy), git, C++"
+        - "Novice: C, Java, SQL (Postgres), HTML/CSS"
     - title: Tools
       items:
         - "Familiar: LaTeX (Overleaf/VSCode), Microsoft Office"
@@ -142,7 +167,7 @@
     - title: Vice President
       institution: KAIST Vlab (AI Club)
       year: 2026 Spring
-    - title: ML (Math Letter) Editor
+    - title: ML (Math Letter) Editor-in-Chief
       institution: KAIST Msquare (Mathematics Club)
       year: 2026
     - title: Automata Research Group

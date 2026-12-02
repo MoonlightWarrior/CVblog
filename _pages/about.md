@@ -32,6 +32,8 @@ latest_posts:
 
 I am a third-year undergraduate student in Computer Science and Mathematical Sciences at KAIST, with research interests across the mathematical foundations of machine learning. I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory.
 
+This winter (from December 2026), I am a research intern at the <a href="https://siml.kaist.ac.kr/">SIML Lab</a> (Statistical Inference and Machine Learning, Prof. Juho Lee) at the KAIST Kim Jaechul Graduate School of AI, through the KAIST AI Research Internship (KAIRI) program.
+
 <div class="research-interests">
   <span>ML/AI Mathematical Theory</span>
   <span>Optimization</span>
@@ -62,13 +64,3 @@ I am a third-year undergraduate student in Computer Science and Mathematical Sci
     color: var(--global-hover-text-color);
   }
 </style>
-
-<div class="optimizer-anim">
-  <video class="only-light" autoplay loop muted playsinline disablepictureinpicture aria-label="Animation: gradient descent evolving into Adam">
-    <source src="{{ '/assets/video/optimizer_light.webm' | relative_url }}" type="video/webm">
-  </video>
-  <video class="only-dark" autoplay loop muted playsinline disablepictureinpicture aria-label="Animation: gradient descent evolving into Adam">
-    <source src="{{ '/assets/video/optimizer_dark.webm' | relative_url }}" type="video/webm">
-  </video>
-  <span class="optimizer-anim-caption">From a plain gradient step to Adam — momentum, then made adaptive.</span>
-</div>

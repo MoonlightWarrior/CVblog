@@ -57,6 +57,22 @@
       linkitems:
         - link: https://sites.google.com/yonsei.ac.kr/was2026/home
           linkname: 홈페이지
+    - title: "Mathematics × AI: Challenges and Opportunities — 세미나 참가"
+      institution: KIAS (고등과학원)
+      location: 서울, KR
+      year: 2026년 7월
+      linkitems:
+        - link: https://symposia.kias.re.kr/2026-Math-X-AI
+          linkname: 홈페이지
+    - title: "연구인턴 — KAIST 김재철AI대학원 연구인턴십 (KAIRI)"
+      institution: SIML 연구실, KAIST 김재철AI대학원
+      location: 서울 AI 허브, KR
+      year: 2026년 12월
+      description:
+        - Statistical Inference and Machine Learning 연구실 (이주호 교수님)
+      linkitems:
+        - link: https://siml.kaist.ac.kr/
+          linkname: 홈페이지
 
 - title: 강의 경력
   type: time_table
@@ -64,6 +80,8 @@
     - year: 2026 가을
       items:
         - CS322 오토마타 이론 개론 — 조교(TA), KAIST
+    - year: 2026 봄
+      items:
         - MAS201 상미분방정식 개론 — 헬프데스크, KAIST
 
 - title: 주요 학술 프로젝트
@@ -91,13 +109,20 @@
     - year: 2026 가을
       items:
         - 우등생 프로그램 (Honors Program), KAIST
+    - year: 2026
+      items:
+        - 전국 대학생 수학경시대회 동상 (대한수학회)
     - year: 2025 가을
       items:
         - Dean's List, KAIST 새내기과정학부
     - year: 2025
       items:
         - 전국 대학생 수학경시대회 금상 (대한수학회)
+        - ICPC 서울 리저널 본선 진출 (ICPC Korea)
         - 국가 이공계 우수 장학금 (한국장학재단)
+    - year: "2025, 2026"
+      items:
+        - KAIST–POSTECH 학생대제전(Science War) AI 대회 우승 (동아리 단위)
     - year: 2025 - 2030
       items:
         - KAIST 총장장학금
@@ -110,11 +135,11 @@
   contents:
     - title: 수학 (Mathematics)
       items:
-        - 미적분학, 선형대수학, 미분방정식, 위상수학
-        - 학습이론, 수리통계학, 고급통계학, 수치해석
+        - 미적분학, 선형대수학, 미분방정식, 위상수학, 측도론
+        - 학습이론, 확률론, 수리통계학, 고급통계학, 수치해석
     - title: 컴퓨터과학 (Computer Science)
       items:
-        - 자료구조, 알고리즘 입문, 컴퓨터 구조, 시스템 프로그래밍
+        - 자료구조, 알고리즘 입문, 컴퓨터 구조, 시스템 프로그래밍, 운영체제
         - 프로그래밍 언어, 함수형 프로그래밍, 형식언어 및 오토마타, 데이터베이스 입문
         - 기계학습 입문, 강화학습 입문, 컴퓨터 보안, 네트워크
 
@@ -123,8 +148,8 @@
   contents:
     - title: 프로그래밍 (Programming)
       items:
-        - "익숙함: Python (PyTorch, NumPy), git"
-        - "초급: C, C++, Java, SQL (Postgres), HTML/CSS"
+        - "익숙함: Python (PyTorch, NumPy), git, C++"
+        - "초급: C, Java, SQL (Postgres), HTML/CSS"
     - title: 도구 (Tools)
       items:
         - "익숙함: LaTeX (Overleaf/VSCode), Microsoft Office"
@@ -142,7 +167,7 @@
     - title: 부회장
       institution: KAIST Vlab (AI 동아리)
       year: 2026 봄
-    - title: ML (Math Letter) 에디터
+    - title: ML (Math Letter) 편집장
       institution: KAIST Msquare (수학 동아리)
       year: 2026
     - title: 오토마타 연구 그룹
