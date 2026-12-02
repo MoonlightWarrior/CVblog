@@ -7,21 +7,21 @@ ninja.data = [{
     title: "about",
     section: "Navigation",
     handler: () => {
-      window.location.href = "/CVblog/";
+      window.location.href = "/";
     },
   },{id: "nav-이력서",
           title: "이력서",
           description: "김강민의 이력서입니다 (PDF로도 내려받을 수 있습니다).",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/CVblog/ko/cv/";
+            window.location.href = "/ko/cv/";
           },
         },{id: "nav-cv",
           title: "CV",
           description: "Curriculum vitae of Kangmin Kim — also available as a downloadable PDF.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/CVblog/cv/";
+            window.location.href = "/cv/";
           },
         },{id: "news-launched-my-personal-academic-homepage",
           title: 'Launched my personal academic homepage. 🎉',
@@ -34,7 +34,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/CVblog/assets/pdf/cv.pdf", "_blank");
+          window.open("/assets/pdf/cv.pdf", "_blank");
         },
       },{
         id: 'social-email',
@@ -62,7 +62,7 @@ ninja.data = [{
         title: 'RSS Feed',
         section: 'Socials',
         handler: () => {
-          window.open("/CVblog/feed.xml", "_blank");
+          window.open("/feed.xml", "_blank");
         },
       },{
       id: 'light-theme',

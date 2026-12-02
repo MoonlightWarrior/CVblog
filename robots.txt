@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://moonlightwarrior.github.io/CVblog/sitemap.xml
+Sitemap: https://eclipser.dev/sitemap.xml
