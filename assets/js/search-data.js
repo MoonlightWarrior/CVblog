@@ -29,6 +29,9 @@ ninja.data = [{
           section: "News",},{id: "news-restructured-my-homepage-added-a-full-html-cv-page-and-tidied-up-the-site-️",
           title: 'Restructured my homepage — added a full HTML CV page and tidied up...',
           description: "",
+          section: "News",},{id: "news-selected-for-the-2026-winter-kaist-ai-research-internship-kairi-joining-the-siml-lab-as-a-research-intern-this-december-️",
+          title: 'Selected for the 2026 Winter KAIST AI Research Internship (KAIRI) — joining the...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
