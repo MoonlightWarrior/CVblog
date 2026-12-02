@@ -22,6 +22,11 @@ HONOR_STYLE = {
 }
 DEFAULT_HONOR_STYLE = ("grouped", "{a} ({b})")
 
+# \cventry{a}{b}{location}{date}{items}: the PDF prints b in bold above a, so b is the
+# heading by default. Education reads better the al-folio way: degree (a) as the heading,
+# school (b) beside the building icon.
+ENTRY_HEADING_FIRST = {"Education"}
+
 LIST_ENVS = ("cvitems", "itemize", "enumerate")
 
 
@@ -270,8 +275,9 @@ def build(root: Path):
         elif kinds == {"entry"}:
             contents = []
             for _, (a, b, c, d, body) in rows:
-                e = {"title": latex_to_html(a)}
-                for k, v in (("institution", b), ("location", c), ("year", d)):
+                head, sub = (a, b) if title in ENTRY_HEADING_FIRST else (b, a)
+                e = {"title": latex_to_html(head)}
+                for k, v in (("institution", sub), ("location", c), ("year", d)):
                     if latex_to_html(v):
                         e[k] = latex_to_html(v)
                 desc = body_items(body)
