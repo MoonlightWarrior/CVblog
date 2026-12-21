@@ -1,11 +1,12 @@
 ---
-layout: cv
+layout: redirect
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 3
 lang: en
 ref: cv
-cv_pdf: cv.pdf
+redirect: /assets/pdf/cv.pdf
+sitemap: false
 description: Curriculum vitae of Kangmin Kim — also available as a downloadable PDF.
 ---
