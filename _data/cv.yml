@@ -90,7 +90,7 @@
     - The National Scholarship for Science and Engineering (Korea Student Aid Foundation)
   - year: 2025, 2026
     items:
-    - Winner on AI Competition(Club-level) (KAIST–POSTECH Science War)
+    - Winner on AI Competition (Club-level) (KAIST–POSTECH Science War)
   - year: 2025 – 2030
     items:
     - KAIST Presidential Fellowship (KAIST)
@@ -103,10 +103,10 @@
   contents:
   - year: 2026 Fall
     items:
-    - CS322(Introduction to Automata Theory) — TA, KAIST
+    - CS322 (Introduction to Automata Theory) — TA; designed problems (incl. exams) and graded them, KAIST
   - year: 2026 Spring
     items:
-    - MAS201(Introduction to Ordinary Differential Equations) — Help Desk, KAIST
+    - MAS201 (Introduction to Ordinary Differential Equations) — Help Desk, KAIST
 
 - title: Relevant Coursework
   type: time_table
@@ -138,10 +138,10 @@
   - title: Languages
     items:
     - 'Native: Korean'
-    - 'Highly Proficient: English(TOEFL 112/120, TOEIC 940/990)'
+    - 'Highly Proficient: English (TOEFL 112/120, TOEIC 940/990)'
   - title: Programming
     items:
-    - 'Familiar: <b>Python (PyTorch, NumPy, etc.)</b>, git,C++'
+    - 'Familiar: <b>Python (PyTorch, NumPy, etc.)</b>, git, C++'
     - 'Novice: C, Java, SQL (Postgres), HTML/CSS'
   - title: Computer Misc.
     items:
@@ -157,9 +157,9 @@
   - title: Vice President
     institution: KAIST Vlab (AI Club)
     year: 2026 Spring
-  - title: ML(Math Letter) Editor-in-Chief
+  - title: ML (Math Letter) Editor-in-Chief
     institution: KAIST Msquare (Mathematics Club)
     year: '2026'
   - title: Automata Research Group
-    institution: GRASP(Graph Research)
+    institution: GRASP (Graph Research)
     year: '2026'
