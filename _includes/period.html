@@ -1,0 +1,11 @@
+{%- comment -%} "2026.12 -" becomes "Since 2026.12", and the seasons become Korean on the Korean page {%- endcomment -%}
+{%- assign p = include.of | append: '' -%}
+{%- assign tail = p | slice: -2, 2 -%}
+{%- if tail == ' -' -%}
+  {%- assign p = p | split: ' -' | first -%}
+  {%- assign p = site.data.labels.since[page.lang] | replace: '%', p -%}
+{%- endif -%}
+{%- if page.lang == 'ko' -%}
+  {%- for s in site.data.labels.seasons %}{% assign p = p | replace: s[0], s[1] %}{% endfor -%}
+{%- endif -%}
+<span class="per{% if include.again %} again{% endif %}">{{ p }}</span>

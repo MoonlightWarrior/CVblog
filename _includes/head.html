@@ -1,0 +1,87 @@
+{%- assign me = site.data.profile -%}
+{%- assign lang = page.lang -%}
+{%- assign title = page.title | default: me.name[lang] -%}
+{%- assign description = me.description[lang] -%}
+{%- assign card = '/assets/img/card.png' -%}
+{%- if lang == 'ko' %}{% assign card = '/assets/img/card-ko.png' %}{% endif -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- else %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="ko" href="{{ '/ko/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{%- endif %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ card | versioned | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ me.name[lang] }}, {{ me.role[lang] }}">
+<meta property="og:locale" content="{% if lang == 'ko' %}ko_KR{% else %}en_US{% endif %}">
+<meta property="og:locale:alternate" content="{% if lang == 'ko' %}en_US{% else %}ko_KR{% endif %}">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32.png' | versioned }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | versioned }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | versioned }}">
+
+<meta name="theme-color" content="#f8fafb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080d12" media="(prefers-color-scheme: dark)">
+<script>
+/* before the first paint: the theme chosen last time, and that scripts run at all */
+(function (root) {
+  root.classList.add('js');
+  try { var t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'dark' && t !== 'light') return;
+  root.dataset.theme = t;
+  document.querySelectorAll('meta[name=theme-color]').forEach(function (m) { m.content = t === 'dark' ? '#080d12' : '#f8fafb'; });
+})(document.documentElement);
+</script>
+
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plex-sans-kr/latin-400.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plex-sans-kr/latin-500.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plex-sans-kr/latin-600.woff2">
+<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | versioned }}">
+<link rel="stylesheet" href="{{ '/assets/css/base.css' | versioned }}">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | versioned }}">
+{%- unless page.noindex %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": {{ lang | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "name": {{ me.name.en | jsonify }},
+    "alternateName": {{ me.name.ko | jsonify }},
+    "description": {{ me.role[lang] | jsonify }},
+    "email": {{ me.email | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "KAIST", "url": "https://www.kaist.ac.kr/" },
+    "sameAs": {{ me.links | map: 'url' | jsonify }}
+  }
+}
+</script>
+{%- endunless %}
+{%- if jekyll.environment == 'production' and site.google_analytics %}
+
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', '{{ site.google_analytics }}');
+</script>
+{%- endif %}

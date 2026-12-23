@@ -1,0 +1,15 @@
+{%- comment -%}
+  The sea chart with its readout. start: "x,y" of the first run in the units of sea.js, left out for the usual one.
+{%- endcomment -%}
+{%- assign l = site.data.labels -%}
+{%- assign lang = page.lang -%}
+<figure class="figure" aria-label="{{ l.figure[lang] }}"
+  data-start="{{ include.start }}" data-run="{{ l.run[lang] }}" data-deepest="{{ l.deepest[lang] }}" data-local="{{ l.local[lang] }}" data-land="{{ l.land[lang] }}">
+  <div class="sea" tabindex="0" role="application" aria-label="{{ l.sea[lang] }}"></div>
+  <figcaption class="legend">
+    <output class="read mono"></output>
+    <p class="hint">{{ l.caption[lang] }}</p>
+    <p class="hint keys">{{ l.keys[lang] }}</p>
+  </figcaption>
+  <p class="sr-only" role="status"></p>
+</figure>

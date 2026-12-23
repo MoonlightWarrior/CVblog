@@ -1,0 +1,108 @@
+---
+layout: default
+---
+{%- assign me = site.data.profile -%}
+{%- assign l = site.data.labels -%}
+{%- assign lang = page.lang -%}
+<section class="hero">
+  <div class="wrap first">
+    <div class="who">
+      <h1>{{ me.name[lang] }}</h1>
+      <p class="role">{{ me.role[lang] }}</p>
+      <div class="bio">{{ me.bio[lang] | markdownify | strip }}</div>
+      <p class="acts"><a class="btn solid cv" href="{{ me.cv }}" data-print="{{ me.cv | absolute_url }}">{{ l.cv[lang] }}</a><a class="btn" href="mailto:{{ me.email }}">{{ me.email }}</a></p>
+    </div>
+    {% include chart.html %}
+  </div>
+</section>
+
+<section class="wrap ledger research" id="research" tabindex="-1">
+  <h2>{{ l.research[lang] }}</h2>
+  <ul class="rows">
+  {%- for item in site.data.research %}
+    {%- assign tail = item.period | slice: -2, 2 %}
+    <li>
+      {% include period.html of=item.period %}
+      <div class="body{% if tail == ' -' %} now{% endif %}">
+        <h3>{{ item[lang].title }}</h3>
+        {{ item[lang].text | markdownify | strip }}
+        {%- if item[lang].place %}
+        <p class="place">{{ item[lang].place }}</p>
+        {%- endif %}
+      </div>
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap ledger lines" id="projects" tabindex="-1">
+  <h2>{{ l.projects[lang] }}</h2>
+  <ul class="rows">
+  {%- for item in site.data.projects %}
+    <li>
+      {% include period.html of=item.period %}
+      <h3{% unless item[lang].detail %} class="wide"{% endunless %}>{{ item[lang].title }}</h3>
+      {%- if item[lang].detail %}
+      <p class="det">{{ item[lang].detail }}</p>
+      {%- endif %}
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<div class="wrap pair">
+{%- assign pair = 'teaching activities' | split: ' ' %}
+{%- for key in pair %}
+  <section id="{{ key }}" tabindex="-1">
+    <h2>{{ l[key][lang] }}</h2>
+    <ul>
+    {%- for item in site.data[key] %}
+      <li>
+        {% include period.html of=item.period %}
+        <p><b>{{ item[lang].title }}</b>{% if item[lang].detail %}<small>{{ item[lang].detail }}</small>{% endif %}</p>
+      </li>
+    {%- endfor %}
+    </ul>
+  </section>
+{%- endfor %}
+</div>
+
+<section class="wrap ledger lines" id="awards" tabindex="-1">
+  <h2>{{ l.awards[lang] }}</h2>
+  <ul class="rows">
+  {%- assign year = '' %}
+  {%- for item in site.data.awards %}
+    {%- assign again = false %}{% if item.year == year %}{% assign again = true %}{% endif %}{% assign year = item.year %}
+    <li>
+      {% include period.html of=item.year again=again %}
+      <h3{% unless item[lang].by %} class="wide"{% endunless %}>{% if item.url %}<a href="{{ item.url }}">{{ item[lang].title }}</a>{% else %}{{ item[lang].title }}{% endif %}</h3>
+      {%- if item[lang].by %}
+      <p class="det">{{ item[lang].by }}</p>
+      {%- endif %}
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap ledger news" id="news" tabindex="-1">
+  <div class="head"><h2>{{ l.news[lang] }}</h2><p>{{ l.moons[lang] }}</p></div>
+  <ul>
+  {%- for item in site.data.news %}
+    {%- assign date = item.date | date: '%Y-%m-%d' %}
+    <li id="news-{{ forloop.rindex }}">{{ item.date | moon: lang }}<time datetime="{{ date }}">{{ date }}</time>{{ item[lang] | markdownify | strip }}</li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap ledger contact" id="contact" tabindex="-1">
+  <h2>{{ l.contact[lang] }}</h2>
+  <div>
+    <p><a class="big" href="mailto:{{ me.email }}">{{ me.email }}</a></p>
+    <p class="place">{{ me.location[lang] }}</p>
+    <ul class="links">
+    {%- for link in me.links %}
+      <li><a rel="me" href="{{ link.url }}">{{ link.name[lang] }}</a></li>
+    {%- endfor %}
+    </ul>
+  </div>
+</section>

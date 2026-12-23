@@ -1,0 +1,24 @@
+{%- assign l = site.data.labels -%}
+{%- assign lang = page.lang -%}
+{%- assign home = '' -%}{%- if page.layout != 'home' %}{% assign home = '/' %}{% endif -%}
+{%- assign other = '/ko/' -%}{%- assign other_lang = 'ko' -%}
+{%- if lang == 'ko' %}{% assign other = '/' %}{% assign other_lang = 'en' %}{% endif -%}
+{%- assign sections = 'research projects teaching awards news contact' | split: ' ' -%}
+{%- capture links -%}
+{%- for s in sections %}<li><a href="{{ home }}#{{ s }}">{{ l[s][lang] }}</a></li>{% endfor -%}
+{%- endcapture -%}
+<header class="bar">
+  <nav aria-label="{{ l.sections[lang] }}"><ul>{{ links }}</ul></nav>
+  <details class="menu">
+    <summary>{% include icons/list.svg %}<span>{{ l.menu[lang] }}</span></summary>
+    <nav aria-label="{{ l.sections[lang] }}"><ul>{{ links }}</ul></nav>
+  </details>
+  <div class="tools">
+    <a href="https://blog.eclipser.dev/">{{ l.blog[lang] }}</a>
+    <a href="{{ other }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}">{{ l.other_language[lang] }}</a>
+    <button type="button" class="theme" aria-label="{{ l.theme[lang] }}">
+      <span class="to-dark">{% include icons/moon.svg %}</span>
+      <span class="to-light">{% include icons/sun.svg %}</span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,18 @@
+{%- comment -%} An old address: sends the visitor to page.to at once. The pages are made from _data/redirects.yml {%- endcomment -%}
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | {{ site.title }}</title>
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<link rel="canonical" href="{{ page.to | absolute_url | split: '#' | first }}">
+<meta http-equiv="refresh" content="0; url={{ page.to }}">
+<script>location.replace({{ page.to | jsonify }})</script>
+</head>
+<body>
+<p><a href="{{ page.to }}">{{ page.title }}</a></p>
+</body>
+</html>

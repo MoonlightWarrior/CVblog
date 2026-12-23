@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include bar.html %}
+<main>
+{{ content }}
+</main>
+<script src="{{ '/assets/js/contours.js' | versioned }}" defer></script>
+<script src="{{ '/assets/js/sea.js' | versioned }}" defer></script>
+<script src="{{ '/assets/js/chart.js' | versioned }}" defer></script>
+<script src="{{ '/assets/js/page.js' | versioned }}" defer></script>
+</body>
+</html>

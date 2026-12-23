@@ -1,0 +1,86 @@
+/* Colours, type and the parts every page has. The two dark blocks say the same: keep them in step. */
+
+/* stands in until Plex has loaded, at the same width and height, so that nothing moves */
+@font-face{font-family:"Plex Stand-in";src:local("Arial"),local("Liberation Sans"),local("Roboto");size-adjust:101%;ascent-override:107%;descent-override:41%;line-gap-override:0%}
+@font-face{font-family:"Plex Stand-in";font-weight:600;src:local("Arial Bold"),local("Liberation Sans Bold"),local("Roboto Bold");size-adjust:97%;ascent-override:112%;descent-override:43%;line-gap-override:0%}
+
+:root{
+  color-scheme:light;
+  --page:#f8fafb;--raise:#ffffff;--sunk:#edf2f5;--ink:#10202a;--ink-2:#3f515b;--ink-3:#586b76;--line:rgb(16 32 42/.15);--rule:#10202a;
+  --accent:#a3195b;--disc:#2f3d46;--lit:#fcfdfd;
+  --sea-1:#8fcbe8;--sea-2:#b5dff2;--sea-3:#d5eef9;--sea-4:#e9f5fa;--shore:#bfd0a6;--land:#f3e2a4;--land-2:#efda92;--land-line:#cdb766;--iso:#7fa9bf;--coast:#2c3f49;--snd:#2c4553;--snd-deep:#5c7786;
+  --r:4px;--ease:cubic-bezier(.22,1,.36,1);--pad:40px;
+  --sans:"Plex KR","Plex Stand-in",system-ui,sans-serif;
+  --mono:"Plex Mono","Plex KR",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  color-scheme:dark;
+  --page:#080d12;--raise:#141b22;--sunk:#0f161c;--ink:#e2e8ec;--ink-2:#a9b5bd;--ink-3:#87949d;--line:rgb(205 220 230/.15);--rule:#93a0a9;
+  --accent:#f07db0;--disc:#28323a;--lit:#e6eaed;
+  --sea-1:#1d4a61;--sea-2:#163a4e;--sea-3:#10293a;--sea-4:#0b1a24;--shore:#263327;--land:#312e1e;--land-2:#3a3623;--land-line:#5c5435;--iso:#2f5166;--coast:#8a9799;--snd:#a5bac6;--snd-deep:#69818f}}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --page:#080d12;--raise:#141b22;--sunk:#0f161c;--ink:#e2e8ec;--ink-2:#a9b5bd;--ink-3:#87949d;--line:rgb(205 220 230/.15);--rule:#93a0a9;
+  --accent:#f07db0;--disc:#28323a;--lit:#e6eaed;
+  --sea-1:#1d4a61;--sea-2:#163a4e;--sea-3:#10293a;--sea-4:#0b1a24;--shore:#263327;--land:#312e1e;--land-2:#3a3623;--land-line:#5c5435;--iso:#2f5166;--coast:#8a9799;--snd:#a5bac6;--snd-deep:#69818f}
+
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.65 var(--sans);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:600;text-wrap:balance}
+ul{list-style:none}
+svg{display:block}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);transition:text-decoration-color 160ms var(--ease)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+section:focus{outline:none}
+.mono,time{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
+:root{--edge:max(var(--pad),calc((100% - 1360px)/2 + var(--pad)))}
+
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:var(--r);font-size:16px;font-weight:500;text-decoration:none;white-space:nowrap;transition:background-color 160ms var(--ease),color 160ms var(--ease),border-color 160ms var(--ease)}
+.btn:hover{background:var(--ink);color:var(--page)}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--ink);color:var(--page)}
+.btn.solid:hover{background:var(--ink-2);border-color:var(--ink-2)}
+
+/* top bar: the section links keep the text edge, the tools stand in the corner of the window, on land */
+.bar{position:absolute;z-index:3;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px;padding-right:var(--pad);padding-left:var(--edge);pointer-events:none}
+.bar>*{pointer-events:auto}
+.bar ul,.tools{display:flex;align-items:center;gap:28px}
+.bar a,.tools button{display:inline-flex;align-items:center;min-height:40px;text-decoration:none;font-size:16px;color:var(--ink-2);transition:color 160ms var(--ease)}
+.bar a:hover,.tools button:hover{color:var(--ink)}
+.theme{width:40px;justify-content:center;margin:0 -10px}
+.theme svg{width:20px;height:20px}
+.theme .to-light{display:none}
+:root[data-theme=dark] .theme .to-light{display:block}
+:root[data-theme=dark] .theme .to-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .to-light{display:block}:root:not([data-theme=light]) .theme .to-dark{display:none}}
+:root:not(.js) .theme{display:none}
+
+.menu{display:none;position:relative}
+.menu summary{display:flex;align-items:center;gap:8px;min-height:44px;font-size:16px;color:var(--ink-2);cursor:pointer;list-style:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary svg{width:20px;height:20px}
+.menu[open] summary{color:var(--ink)}
+.menu nav{position:absolute;z-index:5;top:48px;left:-8px;width:220px;padding:8px 0;background:var(--raise);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 24px rgb(0 0 0/.14)}
+.menu ul{display:block}
+.menu a{display:flex;min-height:44px;padding:0 16px;color:var(--ink)}
+.menu a:hover{background:var(--sunk)}
+.menu a:focus-visible{outline-offset:-2px}
+
+/* the moon before a date: dark disc, lit part as it stood that night */
+.moon{flex:none;width:28px;height:28px}
+.moon circle{fill:var(--disc)}
+.moon path{fill:var(--lit)}
+
+@media (max-width:959px){.bar{gap:16px}.bar ul,.tools{gap:20px}}
+@media (max-width:759px){
+  :root{--pad:20px}
+  body{font-size:16px}
+  .bar{height:64px}
+  .bar>nav{display:none}.menu{display:block}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

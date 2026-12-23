@@ -1,0 +1,42 @@
+# The first screen and the contact block. "en" is eclipser.dev, "ko" is eclipser.dev/ko/.
+# Texts may hold Markdown, for example [a link](https://example.com).
+
+name:
+  en: Kangmin Kim
+  ko: 김강민
+
+role:
+  en: Computer Science and Mathematical Sciences undergraduate at KAIST
+  ko: KAIST 전산학부, 수리과학과 학부생
+
+bio:
+  en: >-
+    I am a fourth-year undergraduate student in Computer Science and Mathematical Sciences at KAIST,
+    with research interests across the mathematical foundations of machine learning.
+    I expect to complete my B.S. in 2030 (including mandatory military service)
+    and plan to pursue a Ph.D. in machine learning theory.
+  ko: >-
+    저는 KAIST 전산학부(CS)와 수리과학과(MAS)에 재학 중인 학부 4학년 학생이며,
+    기계학습의 수학적 기초를 중심으로 연구에 관심을 두고 있습니다.
+    2030년 KAIST에서 전산학 학사 학위를 마칠 예정이며(병역 의무 기간 포함),
+    이후 기계학습 이론 분야에서 박사 과정에 진학할 계획입니다.
+
+location:
+  en: Daejeon, Republic of Korea
+  ko: 대한민국 대전
+
+email: moonlightkim@kaist.ac.kr
+cv: /assets/pdf/cv.pdf # written by the CV repository, do not move
+
+links:
+  - name: { en: GitHub, ko: GitHub }
+    url: https://github.com/MoonlightWarrior
+  - name: { en: LinkedIn, ko: LinkedIn }
+    url: https://www.linkedin.com/in/kangmin-kim-71401431a
+  - name: { en: Blog, ko: 블로그 }
+    url: https://blog.eclipser.dev/
+
+# Shown to search engines and in link previews.
+description:
+  en: Academic homepage of Kangmin Kim, Computer Science and Mathematical Sciences undergraduate at KAIST.
+  ko: KAIST 전산학부, 수리과학과 학부생 김강민의 학술 홈페이지입니다.

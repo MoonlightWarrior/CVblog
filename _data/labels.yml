@@ -1,0 +1,46 @@
+# Every word of the page that is not content.
+
+research: { en: Research, ko: 연구 }
+projects: { en: Projects, ko: 프로젝트 }
+teaching: { en: Teaching, ko: 조교 활동 }
+activities: { en: Activities, ko: 활동 }
+awards: { en: Awards, ko: 수상 }
+news: { en: News, ko: 소식 }
+contact: { en: Contact, ko: 연락처 }
+
+sections: { en: Sections, ko: 섹션 }
+menu: { en: Menu, ko: 메뉴 }
+blog: { en: Blog, ko: 블로그 }
+cv: { en: CV, ko: CV }
+theme: { en: Switch between light and dark, ko: 밝은 화면과 어두운 화면 전환 }
+other_language: { en: 한국어, ko: English } # the link to the other page, in its own language
+
+moons:
+  en: The moon beside a date is the moon of that night.
+  ko: 날짜 옆의 달은 그날 밤의 달입니다.
+
+# periods
+since: { en: "Since %", ko: "%부터" }
+seasons: { Spring: 봄, Summer: 여름, Fall: 가을, Winter: 겨울 }
+
+# the chart
+figure:
+  en: Gradient descent on a sea chart
+  ko: 해도 위의 경사하강법
+sea:
+  en: Sea chart. Enter starts gradient descent from a random point in the water. The arrow keys choose the point.
+  ko: 해도. Enter를 누르면 물 위의 임의의 점에서 경사하강법을 시작합니다. 화살표 키로 출발점을 고를 수 있습니다.
+caption:
+  en: Gradient descent on the height of the sea floor. <b data-tap="Tap the water">Click the water</b> to start a run from there.
+  ko: 해저의 높이를 목적함수로 둔 경사하강법입니다. <b>물 위를 누르면</b> 그 자리에서 다시 출발합니다.
+keys: # stands in for the caption while the chart has the keyboard
+  en: <b>Enter</b> starts a run from a random point. The arrow keys choose the point.
+  ko: <b>Enter</b>를 누르면 임의의 점에서 출발합니다. 화살표 키로 출발점을 고를 수 있습니다.
+run:
+  en: "depth {a} to {b}, {n} steps"
+  ko: "수심 {a}에서 {b}까지, {n}스텝"
+deepest: { en: deepest basin, ko: 가장 깊은 곳 }
+local: { en: local minimum, ko: 국소 최솟값 }
+land:
+  en: That is land. Pick a point in the water.
+  ko: 그 지점은 육지입니다. 물 위를 골라 주세요.

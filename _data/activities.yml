@@ -1,0 +1,23 @@
+# Newest first. detail is optional.
+
+- period: 2026
+  en:
+    title: President
+    detail: KAIST Vlab (AI Club); Vice President in Spring
+  ko:
+    title: KAIST Vlab(AI 동아리) 회장
+    detail: 봄학기 부회장
+
+- period: 2026
+  en:
+    title: Editor-in-Chief, Math Letter
+    detail: KAIST Msquare (Mathematics Club)
+  ko:
+    title: KAIST Msquare(수학 동아리) Math Letter 편집장
+
+- period: 2026
+  en:
+    title: Automata Research Group
+    detail: GRASP (Graph Research)
+  ko:
+    title: GRASP(그래프 연구) 오토마타 연구 그룹

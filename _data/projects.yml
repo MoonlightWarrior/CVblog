@@ -1,0 +1,25 @@
+# Newest first. detail is optional. period: Spring, Summer, Fall and Winter are translated for the Korean page.
+
+- period: 2026 Spring
+  en:
+    title: Multi-Agent Reinforcement Learning on Mario Kart Environment
+    detail: CS377 Intro to RL, with Dongha Gwak and Seojin Yun
+  ko:
+    title: 마리오 카트 환경에서의 다중 에이전트 강화학습
+    detail: CS377 강화학습 입문, Dongha Gwak, Seojin Yun과 함께
+
+- period: 2025 Fall
+  en:
+    title: Investigating Attack and Defense Strategies on Linear Classification Using Adversarial Training
+    detail: MAS473 Learning Theory, with Jaemin Lim
+  ko:
+    title: 적대적 학습을 활용한 선형 분류 공격·방어 전략 연구
+    detail: MAS473 학습 이론, Jaemin Lim과 함께
+
+- period: 2025 Summer
+  en:
+    title: Developing a File Transfer Protocol and securing it via cryptography
+    detail: CS161 Computer Security, UC Berkeley, with Jaemin Lim
+  ko:
+    title: 파일 전송 프로토콜 개발 및 암호학 기반 보안 구현
+    detail: CS161 컴퓨터 보안, UC Berkeley, Jaemin Lim과 함께

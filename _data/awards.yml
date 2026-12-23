@@ -1,0 +1,37 @@
+# Newest first. A year is printed once for the awards that share it.
+# url is the page of the contest: the title links to it. by (who gave it) and url are optional.
+
+- year: 2026
+  url: https://www.simonmarais.org/east-division4.html
+  en:
+    title: Simon Marais Mathematics Competition, Joint 9th Place in Pairs
+    by: East Division
+  ko:
+    title: Simon Marais Mathematics Competition, Pairs 부문 East Division 공동 9위
+
+- year: 2026
+  url: https://www.kms.or.kr/conference/sub10.html
+  en:
+    title: National University Mathematics Competition, Bronze Prize
+    by: Korean Mathematical Society
+  ko:
+    title: 전국 대학생 수학경시대회 동상
+    by: 대한수학회
+
+- year: 2025
+  url: https://www.kms.or.kr/conference/sub10.html
+  en:
+    title: National University Mathematics Competition, Gold Prize
+    by: Korean Mathematical Society
+  ko:
+    title: 전국 대학생 수학경시대회 금상
+    by: 대한수학회
+
+- year: 2025
+  url: https://icpckorea.org/2025-seoul/regional/
+  en:
+    title: ICPC Seoul Regional Finalist
+    by: ICPC Korea
+  ko:
+    title: ICPC 서울 리저널 본선 진출
+    by: ICPC Korea

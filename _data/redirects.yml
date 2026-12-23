@@ -1,0 +1,11 @@
+# Old addresses and where they lead now. One small page is made for each (see _plugins/redirects.rb).
+# noindex: true keeps an address out of search engines.
+
+- { from: /cv/, to: /assets/pdf/cv.pdf, title: CV, noindex: true }
+- { from: /ko/cv/, to: /assets/pdf/cv.pdf, title: 이력서, lang: ko, noindex: true }
+- { from: /news/, to: "/#news", title: News }
+- { from: /news/announcement_3/, to: "/#news", title: News }
+- { from: /news/announcement_4/, to: "/#news", title: News }
+- { from: /news/announcement_5/, to: "/#news", title: News }
+- { from: /projects/, to: "/#projects", title: Projects }
+- { from: /publications/, to: "/#research", title: Research }

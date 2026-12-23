@@ -1,0 +1,201 @@
+/* ---------- first screen ----------
+   The chart fills it from the open water behind the text to the right edge of the window and ends at the rule of Research. */
+.hero{position:relative;overflow:clip}
+.hero::after{content:"";position:absolute;left:var(--edge);right:0;bottom:0;height:1px;background:var(--rule)}
+.first{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;grid-template-rows:auto 1fr;min-height:clamp(560px,calc(100svh - 84px),1000px);padding-top:72px;padding-bottom:36px}
+.who,.legend{position:relative;z-index:1}
+.who{grid-area:1/1/2/6;padding-top:clamp(8px,9svh - 14px,96px)}
+.who h1{font-size:72px;line-height:1.05;letter-spacing:-.028em;margin-left:-3px}
+:lang(ko) .who h1{letter-spacing:-.02em}
+.role{margin-top:20px;font-size:20px;line-height:1.4;font-weight:500;max-width:22em;text-wrap:balance}
+.bio{margin-top:24px;max-width:29.5em;font-size:18px;color:var(--ink-2);text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* the page that was not found has nothing below the chart */
+.lost .first{min-height:max(560px,100svh)}
+.lost::after{display:none}
+
+/* the readout and its hint. Deep water is the page colour, so this plate cannot be seen: it keeps runs from passing under the words,
+   and the isobaths fade out before them (the mask in chart.js) */
+.figure{grid-area:2/1/3/10;align-self:end;justify-self:start;padding-top:32px}
+.legend{display:grid;margin:-4px;padding:4px;background:var(--page);font-size:14px;line-height:21px;color:var(--ink-2)}
+/* the strip between the words and the rule is not water to start from: a run from there would have to pass under them */
+.legend::after{content:"";position:absolute;left:0;right:0;top:100%;height:48px}
+.read{display:block;min-height:21px;color:var(--ink);word-spacing:-.15em}
+:lang(ko) .read{word-spacing:-.32em}
+.hint{grid-area:2/1;margin-top:4px;text-wrap:pretty}
+.hint b{font-weight:500;color:var(--ink);white-space:nowrap}
+/* while the chart has the keyboard the hint speaks of keys */
+.keys,.sea:focus-visible~.legend .hint{visibility:hidden}
+.sea:focus-visible~.legend .keys{visibility:visible}
+/* without scripts there is no chart, and the first screen is only as high as its text */
+:root:not(.js) .figure{display:none}
+:root:not(.js) .first{min-height:0;padding-bottom:88px}
+
+/* ---------- the chart ---------- */
+.sea{position:absolute;z-index:0;inset:0;outline:none;user-select:none;-webkit-user-select:none}
+.sea svg{position:absolute;inset:0;max-width:none}
+.sea .base{animation:surface 320ms var(--ease)}
+@keyframes surface{from{opacity:0}}
+.sea .over{will-change:transform}
+.sea.wet{cursor:none}
+.t-s4{fill:var(--sea-4)}.t-s3{fill:var(--sea-3)}.t-s2{fill:var(--sea-2)}.t-s1{fill:var(--sea-1)}
+.t-shore{fill:var(--shore)}.t-land{fill:var(--land)}.t-land2,.t-land3{fill:var(--land-2)}.t-land3{fill-opacity:.7}
+.iso,.coast,.low,.hill{fill:none;stroke-linejoin:round}
+.iso{stroke:var(--iso);stroke-width:.7;stroke-opacity:.75}
+.iso[stroke]{stroke:url(#fade)}
+.iso-near{stroke-opacity:1}
+.iso-stop{stop-color:var(--iso)}
+.coast{stroke:var(--coast);stroke-width:1.3}
+.low{stroke:var(--coast);stroke-width:.8;stroke-dasharray:1.2 2.2}
+.hill{stroke:var(--land-line);stroke-width:.8}
+.sea text{font-family:"Plex Sound",var(--sans)}
+.sounding{font-style:italic;font-size:13px;fill:var(--snd);transition:opacity 160ms var(--ease)}
+.sounding .dec{font-size:9px}
+.sounding.far{fill:var(--snd-deep)}
+.sounding.main{fill:var(--ink);font-weight:600;font-size:14px}
+.sounding.under,.sounding.near{opacity:0!important}
+.sea .name{font-size:13px;fill:var(--ink)}
+.sea .name:lang(en){font-style:italic}
+.names text,.ring text{paint-order:stroke;stroke:var(--page);stroke-width:4px;stroke-linejoin:round}
+.sea .height{font:400 12px var(--sans);fill:var(--ink-2)}
+.spot{fill:var(--ink-2)}
+.course{fill:none;stroke:var(--accent)}
+.course .line{stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.course .tick{stroke-width:1.3}
+.course .fix{stroke-width:1.6}
+.course .dot,.course .end{fill:var(--accent);stroke:none}
+.course .old{opacity:.38}.course .old .end{display:none}
+.ring{opacity:0;transition:opacity 160ms var(--ease)}
+.ring.on{opacity:1}
+.ring circle{fill:none;stroke:var(--accent);stroke-width:1.6}
+.ring text{font-style:italic;font-weight:600;font-size:14px;fill:var(--accent)}
+.sea:focus-visible .ring circle{stroke-width:3;r:9px}
+
+/* ---------- ledger: one left edge for headings and periods, one for content ---------- */
+.ledger{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;padding-top:24px;padding-bottom:88px}
+.ledger::before,.pair section::before{content:"";position:absolute;top:0;height:1px;background:var(--rule)}
+.ledger::before{left:var(--pad);right:var(--pad)}
+.research::before{display:none}
+h2{font-size:20px;line-height:1.4}
+.ledger>h2{grid-column:1/-1;margin-bottom:24px}
+/* the first screen leaves 84px for this heading, so the title under it begins at the fold and is not cut by it */
+.research>h2{margin-bottom:32px}
+.rows{display:contents}
+.rows>li{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:baseline}
+.per{font:400 14px/1.6 var(--mono);color:var(--ink-3);word-spacing:-.15em}
+.rows .per{grid-column:1/4}
+.per.again{opacity:0}
+.place{color:var(--ink-2)}
+
+.research .rows>li+li{margin-top:56px}
+.research .body{grid-column:4/12}
+.research h3{font-size:28px;line-height:1.3;letter-spacing:-.012em;font-weight:500}
+.body p{margin-top:12px;max-width:42em;color:var(--ink-2);text-wrap:pretty}
+.now h3+p{font-size:18px;color:var(--ink);max-width:39em}
+.body .place{margin-top:8px}
+
+.lines .rows>li{padding-block:12px}
+.lines h3{grid-column:4/9;font-size:17px;line-height:1.5;font-weight:500;text-wrap:pretty}
+.lines h3.wide{grid-column:4/-1}
+.lines .det{grid-column:9/-1;font-size:16px;line-height:1.55;color:var(--ink-2)}
+
+.pair{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;padding-bottom:88px}
+.pair section{position:relative;padding-top:24px;grid-column:span 6}
+.pair section::before{left:0;right:0}
+.pair h2{margin-bottom:24px}
+.pair li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;padding-block:12px;align-items:baseline}
+.pair p{text-wrap:pretty;line-height:1.5}
+.pair b{font-weight:500}
+.pair small{display:block;font-size:16px;line-height:1.55;color:var(--ink-2)}
+
+.news{align-items:start}
+.news .head{grid-column:1/4}
+.news .head p{margin-top:8px;font-size:14px;line-height:1.55;color:var(--ink-3);max-width:17em;text-wrap:pretty}
+.news>ul{grid-column:4/-1}
+.news li{display:grid;grid-template-columns:28px 104px minmax(0,1fr);gap:0 12px;align-items:start;padding-block:8px;max-width:840px}
+.news li:first-child{padding-top:0}
+.news time{font-size:14px;line-height:28px;color:var(--ink-3)}
+.news li p{line-height:28px;text-wrap:pretty}
+
+.contact{padding-bottom:96px}
+.contact>h2{grid-column:1/4}
+.contact>div{grid-column:4/-1}
+.big{font-size:28px;line-height:1.3;letter-spacing:-.012em;font-weight:500}
+.contact .place{margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:20px}
+.links a{display:inline-flex;align-items:center;min-height:40px}
+
+/* ---------- windows ---------- */
+/* low ones: the whole first screen, chart and run included, fits a 1366 x 768 laptop */
+@media (min-width:960px) and (max-height:839px){
+  .first{padding-top:64px;padding-bottom:28px}
+  .who h1{font-size:64px}.role{margin-top:16px}.bio{margin-top:16px}.acts{margin-top:24px}
+}
+@media (max-width:1159px){.who h1{font-size:56px}.bio{font-size:17px}}
+
+/* tablets and phones: the chart is a band across the page, coast at the right, and the readout lies on its open water */
+@media (max-width:959px){
+  .hero::after{right:var(--pad)}
+  .first,.lost .first{display:flex;flex-direction:column;min-height:0;padding-top:96px;padding-bottom:0}
+  .who{padding-top:0}
+  .figure{position:relative;align-self:stretch;margin-top:20px;padding-top:0}
+  .sea{position:relative;inset:auto;margin-inline:calc(var(--pad)*-1);height:clamp(580px,76vw,720px)}
+  .legend{position:absolute;left:calc(var(--pad)*-1);bottom:36px;width:calc(min(31vw,280px) + var(--pad));margin:0;padding:0 0 0 var(--pad)}
+  .read{min-height:42px}
+  .ledger,.pair{padding-bottom:64px;column-gap:0}
+  .ledger>h2,.pair section{grid-column:1/-1!important}
+  .ledger>h2,.pair h2{margin-bottom:12px}
+  .research .body,.lines h3,.lines .det,.rows .per,.contact>div,.news .head,.news>ul{grid-column:1/-1}
+  .news>ul{margin-top:20px}.news .head p{max-width:none}
+  .pair{row-gap:64px}
+  .rows .per{margin-bottom:4px}.per.again{display:none}
+}
+@media (max-width:759px){
+  .first,.lost .first{padding-top:72px}
+  .who h1{font-size:46px;margin-left:-2px}
+  .role{font-size:18px;margin-top:12px}
+  .bio{margin-top:16px;font-size:16px}.acts{margin-top:24px}
+  .figure{margin-top:24px}
+  .sea{height:130vw}
+  .legend{position:relative;left:auto;bottom:auto;width:auto;margin:0;padding:0 0 40px;background:none}
+  .read{min-height:21px}
+  .research .rows>li+li{margin-top:40px}.now h3+p{font-size:17px}
+  .research h3{font-size:22px}
+  .lines .det{margin-top:4px;font-size:15px}
+  .news li{grid-template-columns:28px minmax(0,1fr);padding-block:12px}
+  .news li p{grid-column:2;line-height:1.6}
+  .big{font-size:21px}
+  .pair li{grid-template-columns:104px minmax(0,1fr);gap:12px}
+}
+@media (max-width:374px){.read{min-height:42px}}
+
+/* ---------- paper: black on white, no chart, and the two addresses a reader needs are written out ---------- */
+@page{margin:16mm}
+@media print{
+  :root,:root[data-theme]{color-scheme:light!important;--page:#fff!important;--ink:#10202a!important;--ink-2:#33434c!important;--ink-3:#4c5d67!important;--line:#c4ccd1!important;--rule:#10202a!important;--disc:#2f3d46!important;--lit:#fff!important}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  html,body{background:#fff}body{font-size:14px}
+  .bar,.figure,.news .head p{display:none!important}
+  .hero{overflow:visible}.hero::after{left:0;right:0}
+  .wrap{max-width:none;padding-inline:0}.ledger::before{left:0;right:0}
+  .first{display:block;min-height:0!important;padding:0 0 24px!important}
+  .who{padding:0}.who h1{font-size:36px}.role{font-size:16px;margin-top:6px;max-width:none}.bio{font-size:14px;line-height:1.5;margin-top:10px;max-width:none}
+  .acts{margin-top:12px;gap:4px 24px}.btn,.btn.solid{min-height:0;padding:0;border:0;background:none;color:var(--ink);font-size:14px;text-decoration:underline}
+  .cv::after{content:": " attr(data-print)}
+  .ledger,.pair{padding-top:14px;padding-bottom:20px}
+  .ledger{grid-template-columns:128px minmax(0,1fr);column-gap:12px}
+  .ledger>h2,.pair h2{margin-bottom:8px}h2{font-size:17px}
+  .ledger>h2,.news .head,.news>ul{grid-column:1/-1!important}
+  .rows .per,.per.again{grid-column:1;display:inline;margin:0}
+  .research .body,.lines h3,.lines h3.wide,.lines .det,.contact>div{grid-column:2}
+  .pair{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;row-gap:0;padding-top:0}
+  .pair section{grid-column:auto!important;padding-top:14px}
+  .pair li{grid-template-columns:88px minmax(0,1fr);gap:8px}
+  .research .rows>li+li{margin-top:16px}.research h3{font-size:16px;font-weight:600}
+  .now h3+p,.body p,.lines h3,.lines .det,.pair li,.pair small,.news li p{font-size:14px;line-height:1.5}.body p{margin-top:4px!important}.lines .det{margin:0}
+  .lines .rows>li,.pair li,.news li{padding-block:5px}.per,.news time{font-size:12px}
+  .news>ul{margin-top:0}.news li{grid-template-columns:20px 84px minmax(0,1fr);max-width:none;align-items:center}.news li p{grid-column:3}.news time{line-height:1.5}.moon{width:18px;height:18px}
+  .big{font-size:16px}.contact .place{margin-top:4px}.links{margin-top:4px}.links a{min-height:0}
+  .rows>li,.pair section,.news li,.contact{break-inside:avoid}h2{break-after:avoid}
+}

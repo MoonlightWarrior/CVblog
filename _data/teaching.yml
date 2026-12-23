@@ -1,0 +1,17 @@
+# Newest first. detail is optional.
+
+- period: 2026 Fall
+  en:
+    title: CS322 Introduction to Automata Theory
+    detail: TA; designed problems (incl. exams) and graded them
+  ko:
+    title: CS322 오토마타 이론 개론
+    detail: 조교(TA), 문제(시험 포함) 출제와 채점
+
+- period: 2026 Spring
+  en:
+    title: MAS201 Introduction to Ordinary Differential Equations
+    detail: Help Desk
+  ko:
+    title: MAS201 상미분방정식 개론
+    detail: 헬프데스크
