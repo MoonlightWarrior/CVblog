@@ -1,1 +1,34 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://eclipser.dev/feed.xml" rel="self" type="application/atom+xml"/><link href="https://eclipser.dev/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-23T16:25:54+00:00</updated><id>https://eclipser.dev/feed.xml</id><title type="html">blank</title><subtitle>Personal academic homepage of Kangmin Kim, a Computer Science and Mathematical Sciences undergraduate at KAIST interested in the mathematical theory of ML/AI, optimization, and sparse recovery. </subtitle></feed>
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Kangmin Kim</title>
+  <subtitle>Academic homepage of Kangmin Kim, Computer Science and Mathematical Sciences undergraduate at KAIST.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://eclipser.dev/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en" href="https://eclipser.dev/"/>
+  <id>https://eclipser.dev/feed.xml</id>
+  <updated>2026-11-27T00:00:00+09:00</updated>
+  <author><name>Kangmin Kim</name><uri>https://eclipser.dev/</uri></author>
+  <entry>
+    <title>Selected for the 2026 Winter KAIST AI Research Internship (KAIRI), joining the SIML Lab...</title>
+    <link rel="alternate" type="text/html" href="https://eclipser.dev/#news-3"/>
+    <id>https://eclipser.dev/#news-3</id>
+    <published>2026-11-27T00:00:00+09:00</published>
+    <updated>2026-11-27T00:00:00+09:00</updated>
+    <content type="html">&lt;p&gt;Selected for the 2026 Winter KAIST AI Research Internship (KAIRI), joining the &lt;a href=&quot;https://siml.kaist.ac.kr/&quot;&gt;SIML Lab&lt;/a&gt; as a research intern this December.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Restructured my homepage and tidied up the site.</title>
+    <link rel="alternate" type="text/html" href="https://eclipser.dev/#news-2"/>
+    <id>https://eclipser.dev/#news-2</id>
+    <published>2026-05-29T00:00:00+09:00</published>
+    <updated>2026-05-29T00:00:00+09:00</updated>
+    <content type="html">&lt;p&gt;Restructured my homepage and tidied up the site.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Launched my personal academic homepage.</title>
+    <link rel="alternate" type="text/html" href="https://eclipser.dev/#news-1"/>
+    <id>https://eclipser.dev/#news-1</id>
+    <published>2025-01-04T00:00:00+09:00</published>
+    <updated>2025-01-04T00:00:00+09:00</updated>
+    <content type="html">&lt;p&gt;Launched my personal academic homepage.&lt;/p&gt;</content>
+  </entry>
+</feed>
