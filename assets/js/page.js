@@ -100,13 +100,14 @@
   });
 
   // draw when the slanted figures have their font, but do not wait long for it.
-  // the first run waits until most of the chart is on screen: at once on a wide window, perhaps after a little scrolling on a phone
+  // the first run waits for the readout, which counts with it: it is there at once on a wide window. On a phone it comes last,
+  // when the water with the course already stands above it
   const fonts = Promise.all(['400', '600'].map(w => document.fonts.load(`italic ${w} 13px "Plex Sound"`))).then(() => document.fonts.ready);
   Promise.race([fonts, new Promise(ok => setTimeout(ok, 1500))]).catch(() => {}).then(() => {
     chart.draw();
     if (calm.matches) return chart.first();
     new IntersectionObserver((entries, io) => {
       if (entries.some(e => e.isIntersecting)) { io.disconnect(); chart.first(); }
-    }, { threshold: .6 }).observe(sea);
+    }, { rootMargin: '0px 0px -20px' }).observe(legend);
   });
 })();
