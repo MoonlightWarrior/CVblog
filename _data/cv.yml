@@ -14,7 +14,7 @@
 - title: Personal Profile
   type: list
   contents:
-  - 'I am a junior undergraduate student in Computer Science and Mathematical Sciences at KAIST. (Will be senior next semester) I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory. My research interests include: ML/AI Mathematical Theory, Optimization, Statistics.'
+  - 'I am a senior undergraduate student in Computer Science and Mathematical Sciences at KAIST. I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory. My research interests include: ML/AI Mathematical Theory, Optimization, Statistics.'
 
 - title: Education
   type: time_table
