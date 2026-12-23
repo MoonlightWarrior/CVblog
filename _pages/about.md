@@ -30,7 +30,7 @@ latest_posts:
 
 <p class="typed-tagline" data-phrases="ML/AI Mathematical Theory|Optimization|Sparse Recovery|Explainable AI|Statistics">&gt;&nbsp;<span class="typed-text"></span><span class="typed-cursor">&#9608;</span></p>
 
-I am a third-year undergraduate student in Computer Science and Mathematical Sciences at KAIST, with research interests across the mathematical foundations of machine learning. I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory.
+I am a fourth-year undergraduate student in Computer Science and Mathematical Sciences at KAIST, with research interests across the mathematical foundations of machine learning. I expect to complete my B.S. in 2030 (including mandatory military service) and plan to pursue a Ph.D. in machine learning theory.
 
 This winter (from December 2026), I am a research intern at the <a href="https://siml.kaist.ac.kr/">SIML Lab</a> (Statistical Inference and Machine Learning, Prof. Juho Lee) at the KAIST Kim Jaechul Graduate School of AI, through the KAIST AI Research Internship (KAIRI) program.
 
